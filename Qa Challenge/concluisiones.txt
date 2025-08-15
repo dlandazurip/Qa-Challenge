@@ -1,0 +1,12 @@
+QA Challenge
+
+1) Hallazgos
+- El flujo de compra de SauceDemo finaliza correctamente
+- Demoblaze API responde con status 200 tanto en éxito como en error
+
+2) Riesgos / Observaciones
+- Variación de mensajes en Demoblaze, seria recomendable estandarizar los mensajes, adicional al crear un mensaje de exito de igual manera enviarlo desde el backend.
+
+3) Próximos pasos / Mejoras
+- Parametrizar baseUrl por ambiente y usar variables de entorno.
+- Añadir más endpoints (productos/órdenes) y pruebas negativas.

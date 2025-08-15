@@ -1,0 +1,13 @@
+{
+  "name": "e2e-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress run",
+    "open": "cypress open",
+    "report": "cypress run --reporter junit --reporter-options 'mochaFile=reports/junit-[hash].xml'"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
